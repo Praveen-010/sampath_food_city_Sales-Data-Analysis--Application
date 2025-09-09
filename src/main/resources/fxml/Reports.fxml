@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" spacing="8" fx:controller="com.sampath.foodcity.controllers.ReportsController">
+  <children>
+    <HBox spacing="8">
+      <DatePicker promptText="From"/>
+      <DatePicker promptText="To"/>
+      <Button text="Run Report"/>
+    </HBox>
+    <Label text="Sales by day will appear here."/>
+  </children>
+  <padding><Insets topRightBottomLeft="8"/></padding>
+</VBox>

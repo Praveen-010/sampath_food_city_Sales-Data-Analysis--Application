@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.sampath.foodcity.controllers.DashboardController">
+  <left>
+    <VBox spacing="8" styleClass="sidebar">
+      <children>
+        <Label text="Dashboard" styleClass="sidebar-title"/>
+        <Button text="Sales" onAction="#showSales"/>
+        <Button text="Inventory" onAction="#showInventory"/>
+        <Button text="Employees" onAction="#showEmployees"/>
+        <Button text="Reports" onAction="#showReports"/>
+      </children>
+      <padding><Insets topRightBottomLeft="16"/></padding>
+    </VBox>
+  </left>
+  <center>
+    <StackPane fx:id="contentArea" />
+  </center>
+</BorderPane>

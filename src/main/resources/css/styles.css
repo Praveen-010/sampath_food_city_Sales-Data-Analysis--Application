@@ -1,0 +1,4 @@
+.title { -fx-font-size: 24px; -fx-font-weight: bold; }
+.sidebar { -fx-background-color: #0f172a; }
+.sidebar .button, .sidebar-title { -fx-text-fill: white; }
+.sidebar .button { -fx-background-color: transparent; -fx-border-color: rgba(255,255,255,0.15); -fx-border-radius: 8; -fx-padding: 8 12; }

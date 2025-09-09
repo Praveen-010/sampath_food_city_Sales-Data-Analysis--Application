@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" spacing="8" fx:controller="com.sampath.foodcity.controllers.SalesController">
+  <children>
+    <HBox spacing="8">
+      <TextField promptText="Scan/Enter Product ID" fx:id="productId"/>
+      <TextField promptText="Quantity" fx:id="qty"/>
+      <Button text="Add" onAction="#addLine"/>
+      <Region VBox.vgrow="ALWAYS"/>
+      <Button text="Checkout" onAction="#checkout"/>
+    </HBox>
+    <TableView fx:id="table">
+      <columns>
+        <TableColumn text="Product"/>
+        <TableColumn text="Qty"/>
+        <TableColumn text="Price"/>
+        <TableColumn text="Total"/>
+      </columns>
+    </TableView>
+  </children>
+  <padding><Insets topRightBottomLeft="8"/></padding>
+</VBox>

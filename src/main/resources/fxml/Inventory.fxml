@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" spacing="8" fx:controller="com.sampath.foodcity.controllers.InventoryController">
+  <children>
+    <HBox spacing="8">
+      <TextField fx:id="searchField" promptText="Search products"/>
+      <Button text="Add Product" onAction="#addProduct"/>
+      <Button text="Refresh" onAction="#refresh"/>
+    </HBox>
+    <TableView fx:id="table">
+      <columns>
+        <TableColumn text="ID" fx:id="colId"/>
+        <TableColumn text="Name" fx:id="colName"/>
+        <TableColumn text="Qty" fx:id="colQty"/>
+        <TableColumn text="Unit Price" fx:id="colPrice"/>
+      </columns>
+    </TableView>
+  </children>
+  <padding><Insets topRightBottomLeft="8"/></padding>
+</VBox>
